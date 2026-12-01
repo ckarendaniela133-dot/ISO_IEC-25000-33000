@@ -1,0 +1,323 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.gray {
+    background: #f4f4f4;
+}
+
+.white {
+    background: #fff;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff914d;
+    color: white;
+    padding: 11px 22px;
+    font-size: 12px;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e97832;
+}
+
+
+/* MENU */
+
+header {
+    background: #050505;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu {
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff914d;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: #ff914d;
+}
+
+
+/* PORTADA */
+
+.hero {
+    background:
+        linear-gradient(rgba(15, 18, 25, .78), rgba(15, 18, 25, .85)),
+        url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1500&q=80");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    min-height: 440px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 0;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.hero-text h2 {
+    font-size: 23px;
+    font-weight: normal;
+    color: #ff914d;
+    margin: 10px 0 20px;
+}
+
+.hero-text p {
+    color: #ddd;
+    font-size: 13px;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.hero-card {
+    background: white;
+    color: #333;
+    max-width: 350px;
+    width: 100%;
+    margin: auto;
+    padding: 25px;
+    border-bottom: 5px solid #ff914d;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.hero-card h3 {
+    text-align: center;
+    font-size: 15px;
+}
+
+.hero-card > p {
+    text-align: center;
+    color: #888;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.quality {
+    border-top: 1px solid #eee;
+    padding: 12px 0;
+    text-align: center;
+}
+
+.quality span {
+    color: #777;
+    font-size: 12px;
+}
+
+.quality strong {
+    font-size: 25px;
+    color: #ff914d;
+    margin: 0 8px;
+}
+
+.quality small {
+    display: block;
+    color: #888;
+    font-size: 11px;
+}
+
+.hero-card .btn {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* FRANJA */
+
+.social {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.social-content {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social h3 {
+    font-size: 14px;
+}
+
+.social p {
+    font-size: 11px;
+    color: #999;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+    color: #bbb;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+/* SECCIONES */
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.section-text h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.section-text h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.section-text p {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.section-text .btn {
+    margin-top: 10px;
+}
+
+
+/* PESTAÑAS */
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+    width: 75px;
+}
+
+.tab {
+    background: #333;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 11px;
+    border-bottom: 1px solid #555;
+}
+
+.tab.active {
+    background: #ff914d;
+}
+
+
+/* ILUSTRACION */
+
+.building {
+    background: #fff;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 8px 20px #0001;
+}
+
+.building-title {
+    color: #ff914d;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.building-bars {
+    height: 100px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 10px;
+    border-bottom: 2px solid #555;
+}
+
+.building-bars i {
+    display: block;
+    width: 20px;
+    background: #444;
+}
+
+.building-bars i:nth-child(1) { height: 40%; }
+.building-bars i:nth-child(2) { height: 70%; }
+.building-bars i:nth-child(3) { height: 90%; }
+.building-bars i:nth-child(4) { height: 55%; }
+.building-bars i:nth-child(5) { height: 80%; }
+.building-bars i:nth-child(6) { height: 35%; }
+
+.building p {
+    font-size: 10px;
+    color: #888;
+    margin-top: 15px;
+}
+
+
